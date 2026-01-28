@@ -1,0 +1,12 @@
+build/
+*.o
+*.log
+*.dot
+*.svg
+*.png
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
